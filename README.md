@@ -1,206 +1,135 @@
-<div align="center">
+# Hey, I'm Shubham Choudhary 👋
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="34px"> Hello, I'm Shubham
+### Full-Stack Engineer | MedusaJS | Next.js | Headless Commerce
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MedusaJS+%2B+Next.js+Commerce;Building+production+apps+for+clients" alt="Typing SVG" />
+I build and maintain production-grade applications, with a focus on headless commerce, scalable backend systems, and modern web experiences.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-choudhary-5074251ba/)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/Shubham31854815)
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/23144438/shubham-choudhary)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/shubham_era/)
+Currently working with **MedusaJS v2, Next.js, TypeScript, and Node.js**, building solutions that solve real business problems.
 
-![Profile Views](https://komarev.com/ghpvc/?username=shubhamchoudhary-2003&label=Profile%20Views&color=0e75b6&style=flat)
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/shubham-choudhary-5074251ba/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/shubhamchoudhary-2003)
+[![Twitter](https://img.shields.io/badge/Twitter-Follow-000000?style=flat-square&logo=x)](https://twitter.com/Shubham31854815)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/23144438/shubham-choudhary)
 
 ---
 
-## 💫 About Me
+## About Me
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+- 💼 Full-stack developer building production applications across e-commerce, SaaS, healthcare, education, and legal industries.
+- 🛒 Specializing in **MedusaJS v2 and headless commerce architecture**.
+- ⚙️ Experienced in custom modules, workflows, integrations, and admin extensions.
+- 🌱 Exploring Kubernetes, AWS infrastructure, and advanced system design.
+- 🤝 Interested in open-source contributions and challenging engineering projects.
 
-💼 Full-stack developer building production web apps for clients across **e-commerce, legal, education, healthcare and SaaS**
+---
 
-🛒 **Currently working on:** Headless commerce with **MedusaJS v2** and **Next.js**
+## What I Build
 
-👯 **Looking to collaborate on:** Full-stack and MedusaJS projects
+### 🛒 Headless Commerce & E-commerce
 
-  </td>
-  <td width="50%" valign="top">
+**MedusaJS v2 · Next.js · PostgreSQL · Redis**
 
-🌱 **Currently learning:** Kubernetes, advanced AWS, and DSA in Java
+- Custom Medusa modules, workflows, and admin extensions.
+- Multi-warehouse inventory and order routing.
+- ERP, 3PL, and third-party service integrations.
+- Automated invoices and warehouse packing slips.
+- Payment integrations with Stripe, PayPal, and Braintree.
+- Performance-focused storefronts with caching and SEO.
 
-💬 **Ask me about:** Medusa modules and workflows, Next.js, Node.js, TypeScript and headless CMS
+### 🌐 Web Platforms & CMS
 
-  </td>
-  </tr>
-</table>
+**Next.js · Payload CMS · Sanity**
 
-## 🚀 What I've Built
+- Production marketing websites.
+- Custom CMS architectures and content workflows.
+- Education and training platforms.
+- Embedded CMS studios and content management experiences.
 
-<table>
-  <tr>
-    <td width="34%" valign="top">
+### ⚙️ Backend Systems & Applications
 
-### 🛒 E-commerce
-<sub>MedusaJS v2 + Next.js</sub>
+**Node.js · TypeScript · PostgreSQL**
 
-- Production online stores with custom Medusa modules, workflows and admin extensions
-- Order routing across multiple 3PL warehouses, with inventory, tracking and ERP sync
-- Invoice and packing-slip PDFs generated automatically and sent to the warehouse
-- Stripe, PayPal and Braintree payments, refund flows and payment reconciliation
-- Fast storefronts with static product pages, cache revalidation and SEO structured data
+- ERP and ticketing applications.
+- Healthcare management systems.
+- Transactional email infrastructure.
+- AI-powered UI generation prototypes.
+- Third-party API integrations and automation.
 
-  </td>
-  <td width="33%" valign="top">
+---
 
-### 🏢 Websites & CMS
-<sub>Next.js + Sanity / Payload</sub>
+## Tech Stack
 
-- Marketing websites for law firms, consultancies and an innovation lab
-- A Payload CMS platform for an education and training institute
-- Sanity-powered sites with an embedded studio, so clients edit their own content
+**Languages**
 
-  </td>
-  <td width="33%" valign="top">
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-### 🧩 Apps & Tools
-<sub>TypeScript + Node.js</sub>
+**Frameworks & Libraries**
 
-- ERP and ticketing systems
-- A healthcare management app
-- An AI UI-generator prototype (v0-style)
-- Transactional email with Resend and Nodemailer
+![MedusaJS](https://img.shields.io/badge/MedusaJS-7C3AED?style=flat-square&logo=medusa&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 
-  </td>
-  </tr>
-</table>
+**Databases & CMS**
 
-## 💻 Tech Stack
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Payload](https://img.shields.io/badge/Payload_CMS-000000?style=flat-square&logo=payloadcms)
+![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=flat-square&logo=sanity&logoColor=white)
 
-<table>
-  <tr>
-    <td align="center" width="150"><b>Languages</b></td>
-    <td>
+**Payments & Integrations**
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![PayPal](https://img.shields.io/badge/PayPal-003087?style=flat-square&logo=paypal&logoColor=white)
+![Braintree](https://img.shields.io/badge/Braintree-000000?style=flat-square)
 
-  </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Frameworks &amp; Libraries</b></td>
-    <td>
+**Cloud & DevOps**
 
-![MedusaJS](https://img.shields.io/badge/MedusaJS-7C3AED?style=for-the-badge&logo=medusa&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-  </td>
-  </tr>
-  <tr>
-    <td align="center"><b>CMS</b></td>
-    <td>
+**Tools & Testing**
 
-![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=for-the-badge&logo=sanity&logoColor=white)
-![Payload](https://img.shields.io/badge/Payload_CMS-000000?style=for-the-badge&logo=payloadcms&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Yarn](https://img.shields.io/badge/Yarn-2C8EBB?style=flat-square&logo=yarn&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=flat-square&logo=eslint&logoColor=white)
 
-  </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Payments</b></td>
-    <td>
+---
 
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![PayPal](https://img.shields.io/badge/PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white)
-![Braintree](https://img.shields.io/badge/Braintree-000000?style=for-the-badge&logo=braintree&logoColor=white)
-
-  </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Styling &amp; UI</b></td>
-    <td>
-
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=material-ui&logoColor=white)
-![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white)
-
-  </td>
-  </tr>
-  <tr>
-    <td align="center"><b>State &amp; Routing</b></td>
-    <td>
-
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-
-  </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Databases</b></td>
-    <td>
-
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-  </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Cloud &amp; DevOps</b></td>
-    <td>
-
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-  </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Testing &amp; Tools</b></td>
-    <td>
-
-![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B)
-![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=Puppeteer&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
-![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white)
-![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)
-![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)
-
-  </td>
-  </tr>
-</table>
-
-## 📊 GitHub Stats
+## GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shubhamchoudhary-2003&theme=github_dark" alt="GitHub Stats" />
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shubhamchoudhary-2003&theme=github_dark" alt="Top Languages" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shubhamchoudhary-2003&theme=github_dark" alt="GitHub Statistics" />
 
-<img src="https://streak-stats.demolab.com?user=shubhamchoudhary-2003&theme=tokyonight" alt="GitHub Streak" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shubhamchoudhary-2003&theme=github_dark" alt="Most Used Languages" />
+
+<img src="https://streak-stats.demolab.com?user=shubhamchoudhary-2003&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
 ---
 
 <div align="center">
-  <sub>Open to collaborating on full-stack and MedusaJS projects · Thanks for visiting! 👋</sub>
+
+### Building things that actually ship.
+
+Open to interesting engineering challenges, open-source collaborations, and MedusaJS projects.
+
+**Thanks for stopping by! 👋**
+
 </div>
