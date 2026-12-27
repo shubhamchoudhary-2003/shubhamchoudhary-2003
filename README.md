@@ -56,6 +56,14 @@ I work full-time at Empire Imports, and part-time as a Senior Software Engineer 
 - **Payload:** pages, navigation, home page, footer, blog and banners, plus a US shipping map that follows each store's product restrictions.
 - **Sanity:** vehicle make and model pages, regional site maps, editable checkout messages and A/B tests for Wipertech.
 
+## Architecture and ownership
+
+- **Hosting platform, designed and built almost entirely by me:** Waylo Cloud lets a merchant launch and run a complete store. I chose to keep each store's data separate, run deployments in the background, and return to the last working version when a new build fails. I also wrote its design documents.
+- **Online store, sole developer:** I built the storefront, backend and integrations, moved admin order search onto its own read model so it can stay fast as orders grow, and made the data migration safe to repeat.
+- **Shared commerce platform, long-term ownership:** I've worked on the Empire Imports platform since March 2025 with a larger team. I started 17 of its plugins, including order fees, order holds and wishlist, and teammates have since worked on many of them.
+
+I can draw any of these on a call and explain the trade-offs, within what each owner allows me to share.
+
 ## Engineering decisions
 
 Most of my work is in private repositories, so here is how I solved some of the harder problems. Ask me about any of them on a call.
