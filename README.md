@@ -4,12 +4,9 @@
 
 I build commerce platforms end to end: checkout, payments, ERP and warehouse integrations, storefronts and admin tools.
 
-Senior Software Engineer at [306 Technologies](https://306technologies.com/about), a [listed Medusa expert](https://medusajs.com/experts/306-technologies), and a contributor to [Medusa core](https://github.com/medusajs/medusa/pull/14718).
+Senior Software Engineer at [306 Technologies](https://306technologies.com/about), a [listed Medusa expert](https://medusajs.com/experts/306-technologies), and a contributor to Medusa core.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/shubham-choudhary-5074251ba/)
-[![Medusa core](https://img.shields.io/badge/Medusa_core-Contributor-7C3AED?style=flat-square)](https://github.com/medusajs/medusa/releases/tag/v2.15.0)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-FE7A16?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/23144438/shubham-choudhary)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x)](https://twitter.com/Shubham31854815)
 
 ## Selected work
 
@@ -22,7 +19,7 @@ Senior Software Engineer at [306 Technologies](https://306technologies.com/about
 
 ## Open source
 
-**[medusajs/medusa#14718](https://github.com/medusajs/medusa/pull/14718)**: I [reported](https://github.com/medusajs/medusa/issues/14717) and fixed a crash in `plugin:db:generate` when model files export enums. It was reviewed by the Medusa team and credited in the [v2.15.0 release](https://github.com/medusajs/medusa/releases/tag/v2.15.0).
+**[medusajs/medusa#14718](https://github.com/medusajs/medusa/pull/14718)**: I reported and fixed a crash in `plugin:db:generate` when model files export enums. It was reviewed by the Medusa team and credited in the [v2.15.0 release](https://github.com/medusajs/medusa/releases/tag/v2.15.0).
 
 ## Skills
 
@@ -46,7 +43,3 @@ Most of my work is in private repositories, so this part comes from my own git h
 - **AI and ML:** a product recommender comparing KNN, EASE and ALS models against a best-seller baseline, a store chat assistant, and a Whisper fine-tuning pipeline.
 
 </details>
-
----
-
-Open to interesting commerce engineering work. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/shubham-choudhary-5074251ba/).
