@@ -1,12 +1,22 @@
 # Shubham Choudhary
 
-**Senior Software Engineer · MedusaJS v2 · B2B Commerce · Payments**
+**Senior Software Engineer · Commerce · ERP · CMS · Payments**
 
-I build commerce platforms end to end: checkout, payments, ERP and warehouse integrations, storefronts and admin tools.
+I build commerce platforms and the business systems around them: checkout, payments, ERP, CMS, warehouse integrations and admin tools.
 
 I work full-time at Empire Imports, and part-time as a Senior Software Engineer at [306 Technologies](https://306technologies.com/about), a [listed Medusa expert](https://medusajs.com/experts/306-technologies). I also contribute to Medusa core.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/shubham-choudhary-5074251ba/)
+
+## At a glance
+
+| | |
+|---|---|
+| **Commerce** | One shared platform behind several live stores, retail and wholesale |
+| **ERP** | SAP Business One, OrderTime, Xero and Acumatica integrations, plus custom ERP software |
+| **CMS** | Payload CMS and Sanity, with editors managing pages, navigation, banners and SEO themselves |
+| **Payments** | Stripe and Authorize.net, card and ACH, saved cards and point of sale |
+| **Open source** | Fix merged into Medusa core and credited in the v2.15.0 release |
 
 ## Selected work
 
@@ -16,6 +26,21 @@ I work full-time at Empire Imports, and part-time as a Senior Software Engineer 
 | **Waylo Commerce**<br>B2B platform on Medusa | Company accounts, credit and spending limits, sales rep ordering, card and ACH payments, point of sale payments |
 | **Waylo Cloud**<br>Hosting for Waylo stores | Deployments and rollback, billing, single sign-on, roles and permissions |
 | **Empire Imports**<br>Shared platform for several live stores: [Vapor Empire](https://vaporempire.com), [Flawless Vape Shop](https://flawlessvapeshop.com), [Puffin Vape Shop](https://puffinvapeshop.com), [Vapor Bridge](https://vaporbridge.com), [The Vaping Empire](https://thevapingempire.com) and [Loyal Distribution](https://loyaldistribution.com) | Retail and wholesale storefronts, checkout, audit logs, order fees and holds, analytics, WooCommerce AI chat |
+| **Garment manufacturing ERP**<br>NestJS and Next.js, built with a small team | Built production schedules, analytics, and Excel and PDF reports. Also worked on quotes, samples and order tracking |
+| **[VidyaOS](https://vidyaos.school)**<br>School management, from my own company, Eryx Innovations Lab | Students, attendance, fees and receipts for multiple schools, with RFID attendance |
+
+## ERP and CMS
+
+**ERP**
+
+- **SAP Business One:** built a Medusa plugin that sends orders to SAP, with sync logs and failure tracking.
+- **OrderTime and Xero:** worked with the team on order sync, payment checks and accounting exports for Wipertech.
+- **Acumatica:** contributed to order sync, admin screens and sync logs.
+
+**CMS**
+
+- **Payload:** pages, navigation, home page, footer, blog and banners, plus a US shipping map that follows each store's product restrictions.
+- **Sanity:** vehicle make and model pages, regional site maps, editable checkout messages and A/B tests for Wipertech.
 
 ## Engineering decisions
 
@@ -44,7 +69,9 @@ Most of my work is in private repositories, so here is how I solved some of the 
 - **Commerce:** MedusaJS v2, WooCommerce, B2B and wholesale, checkout, promotions, inventory
 - **Payments:** Stripe, Authorize.net, PayPal, Braintree
 - **Backend:** TypeScript, Node.js, NestJS, PostgreSQL, Redis, REST APIs, webhooks
-- **Frontend:** React, Next.js, Payload CMS, Sanity
+- **ERP and accounting:** SAP Business One, OrderTime, Acumatica, Xero
+- **CMS:** Payload CMS, Sanity
+- **Frontend:** React, Next.js, Tailwind CSS
 - **AI and ML:** Python, FastAPI, recommendation models, chat assistants, Whisper
 - **Cloud and testing:** Docker, AWS, Cloudflare, GitLab CI, Jest, Vitest
 
