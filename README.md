@@ -1,10 +1,10 @@
 # Hey, I'm Shubham Choudhary 👋
 
-### Full-Stack Engineer | MedusaJS | Next.js | Headless Commerce
+### Senior Software Engineer | MedusaJS v2 | B2B Commerce | Payments | Next.js
 
-I build and maintain production-grade applications, with a focus on headless commerce, scalable backend systems, and modern web experiences.
+I build commerce platforms: B2B checkout, payments, ERP and warehouse integrations, and the storefronts and admin tools around them.
 
-Currently working with **MedusaJS v2, Next.js, TypeScript, and Node.js**, building solutions that solve real business problems.
+Senior Software Engineer at [306 Technologies](https://306technologies.com/about), with a fix merged into [Medusa core](https://github.com/medusajs/medusa/pull/14718).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/shubham-choudhary-5074251ba/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/shubhamchoudhary-2003)
@@ -23,6 +23,39 @@ Currently working with **MedusaJS v2, Next.js, TypeScript, and Node.js**, buildi
 
 ---
 
+## Selected Work
+
+| Project | What I worked on |
+|---|---|
+| **[Wipertech](https://306technologies.com/projects/wipertech)**: wiper retailer in Australia and New Zealand | Warehouse, courier, accounting and ERP integrations, vehicle data, free gifts, refunds and order management |
+| **Waylo Commerce**: B2B commerce platform on Medusa | Company accounts, credit and spending limits, sales rep ordering, card and ACH payments, saved company cards, point of sale payments |
+| **Waylo Cloud**: hosting for Waylo stores | Deployments and rollback, billing, single sign-on, roles and permissions |
+| **Empire stores**, including Vapor Empire and Loyal Distribution | Retail and wholesale storefronts, checkout, audit logs, order fees and holds, clearance rules, analytics, WooCommerce AI chat |
+
+<details>
+<summary><b>Evidence and how to check it</b></summary>
+
+<br>
+
+**Public**
+
+- Merged fix in Medusa core: [medusajs/medusa#14718](https://github.com/medusajs/medusa/pull/14718). It stops `plugin:db:generate` crashing when model files export enums.
+- Listed as Senior Software Engineer on the [306 Technologies team page](https://306technologies.com/about).
+- [Wipertech case study](https://306technologies.com/projects/wipertech), which describes the whole team's work.
+
+**From private repositories**
+
+These come from my own git history, so they can't be checked publicly. I'm happy to talk through the design in an interview.
+
+- About 2,400 commits across 20 repositories since March 2025. Some are repeats from work moved between branches.
+- Payments: Authorize.net and Stripe, including unknown payment outcomes, repeated captures, voids, refunds and rollback.
+- B2B: checkout rules for company membership, credit, spending limits and approvals.
+- AI and ML: a product recommender comparing KNN, EASE and ALS models against a best-seller baseline, a store chat assistant, and a Whisper fine-tuning pipeline.
+
+</details>
+
+---
+
 ## What I Build
 
 ### 🛒 Headless Commerce & E-commerce
@@ -33,7 +66,7 @@ Currently working with **MedusaJS v2, Next.js, TypeScript, and Node.js**, buildi
 - Multi-warehouse inventory and order routing.
 - ERP, 3PL, and third-party service integrations.
 - Automated invoices and warehouse packing slips.
-- Payment integrations with Stripe, PayPal, and Braintree.
+- Payment integrations with Stripe, Authorize.net, PayPal, and Braintree.
 - Performance-focused storefronts with caching and SEO.
 
 ### 🌐 Web Platforms & CMS
@@ -52,6 +85,7 @@ Currently working with **MedusaJS v2, Next.js, TypeScript, and Node.js**, buildi
 - ERP and ticketing applications.
 - Healthcare management systems.
 - Transactional email infrastructure.
+- AI chat, product recommendations and speech-to-text pipelines.
 - AI-powered UI generation prototypes.
 - Third-party API integrations and automation.
 
@@ -72,6 +106,7 @@ Currently working with **MedusaJS v2, Next.js, TypeScript, and Node.js**, buildi
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 
