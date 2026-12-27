@@ -17,6 +17,24 @@ I work full-time at Empire Imports, and part-time as a Senior Software Engineer 
 | **Waylo Cloud**<br>Hosting for Waylo stores | Deployments and rollback, billing, single sign-on, roles and permissions |
 | **Empire Imports**<br>Shared platform for several live stores: [Vapor Empire](https://vaporempire.com), [Flawless Vape Shop](https://flawlessvapeshop.com), [Puffin Vape Shop](https://puffinvapeshop.com), [Vapor Bridge](https://vaporbridge.com), [The Vaping Empire](https://thevapingempire.com) and [Loyal Distribution](https://loyaldistribution.com) | Retail and wholesale storefronts, checkout, audit logs, order fees and holds, analytics, WooCommerce AI chat |
 
+## Engineering decisions
+
+Most of my work is in private repositories, so here is how I solved some of the harder problems. I'm happy to walk through any of them in an interview.
+
+| Problem | What I did |
+|---|---|
+| **A payment gateway times out and may have charged the card** | Record the outcome as unknown, keep the session, and let the signed webhook find and void a charge that has no order |
+| **The gateway sends the same webhook twice, or late** | Check the signature, record each notification once, and read the current state from the gateway. A repeat does nothing unless the first run failed |
+| **Two staff members take payment for the same order** | Lock the order, authorize, place it, check the total still matches, and only then capture. A failure rolls back the earlier steps |
+| **Employees share a company's saved cards** | Check who is paying again at checkout, and stop people using the cards once they leave the company |
+| **Single sign-on between a hosting platform and its stores** | Single-use tokens, stored only as a hash, that expire after 60 seconds |
+| **A deployment is interrupted by a restart** | Find jobs that no longer exist in the queue at startup and mark them failed, so they can be retried |
+| **Choosing a recommendation model** | Compare KNN, EASE and ALS against a best-seller baseline, using later sales the models had not seen |
+
+**Testing:** unit and HTTP integration tests with Jest, including payment failures, permissions and webhooks.
+
+**Scale of work:** about 2,400 commits across 20 repositories since March 2025. Some are repeats from work moved between branches.
+
 ## Open source
 
 **[medusajs/medusa#14718](https://github.com/medusajs/medusa/pull/14718)**: I reported and fixed a crash in `plugin:db:generate` when model files export enums. It was reviewed by the Medusa team and credited in the [v2.15.0 release](https://github.com/medusajs/medusa/releases/tag/v2.15.0).
@@ -30,16 +48,3 @@ I work full-time at Empire Imports, and part-time as a Senior Software Engineer 
 - **AI and ML:** Python, FastAPI, recommendation models, chat assistants, Whisper
 - **Cloud and testing:** Docker, AWS, Cloudflare, GitLab CI, Jest, Vitest
 
-<details>
-<summary><b>More detail on the private work</b></summary>
-
-<br>
-
-Most of my work is in private repositories, so this part comes from my own git history. I'm happy to walk through the design in an interview.
-
-- **Scale:** about 2,400 commits across 20 repositories since March 2025. Some are repeats from work moved between branches.
-- **Payments:** unknown payment outcomes, repeated captures, voids, refunds and rollback.
-- **B2B:** checkout rules for company membership, credit, spending limits and approvals.
-- **AI and ML:** a product recommender comparing KNN, EASE and ALS models against a best-seller baseline, a store chat assistant, and a Whisper fine-tuning pipeline.
-
-</details>
