@@ -18,6 +18,19 @@ I work full-time at Empire Imports, and part-time as a Senior Software Engineer 
 | **Payments** | Stripe and Authorize.net, card and ACH, saved cards and point of sale |
 | **Open source** | Fix merged into Medusa core and credited in the v2.15.0 release |
 
+## Check my work
+
+| What you can check | Where |
+|---|---|
+| Code reviewed and merged by the Medusa team | [Pull request #14718](https://github.com/medusajs/medusa/pull/14718) |
+| Medusa crediting me by name | [v2.15.0 release notes](https://github.com/medusajs/medusa/releases/tag/v2.15.0) |
+| My role at 306 Technologies | [My 306 team page](https://306technologies.com/team/shubham-choudhary) |
+| A client project I worked on | [Wipertech case study](https://306technologies.com/projects/wipertech) |
+| Live stores on the platform I work on | [Vapor Empire](https://vaporempire.com), [Flawless Vape Shop](https://flawlessvapeshop.com), [Puffin Vape Shop](https://puffinvapeshop.com) |
+| My own product | [VidyaOS](https://vidyaos.school) |
+
+**Want to see more?** Most of my code belongs to employers and clients, so it is private. I'm happy to join a video call and walk you through the architecture, decisions and trade-offs, and show code where the owner allows it. [Message me on LinkedIn](https://www.linkedin.com/in/shubham-choudhary-5074251ba/) to arrange a time.
+
 ## Selected work
 
 | Project | What I built or worked on |
@@ -26,6 +39,7 @@ I work full-time at Empire Imports, and part-time as a Senior Software Engineer 
 | **Waylo Commerce**<br>B2B platform on Medusa | Company accounts, credit and spending limits, sales rep ordering, card and ACH payments, point of sale payments |
 | **Waylo Cloud**<br>Hosting for Waylo stores | Deployments and rollback, billing, single sign-on, roles and permissions |
 | **Empire Imports**<br>Shared platform for several live stores: [Vapor Empire](https://vaporempire.com), [Flawless Vape Shop](https://flawlessvapeshop.com), [Puffin Vape Shop](https://puffinvapeshop.com), [Vapor Bridge](https://vaporbridge.com), [The Vaping Empire](https://thevapingempire.com) and [Loyal Distribution](https://loyaldistribution.com) | Retail and wholesale storefronts, checkout, audit logs, order fees and holds, analytics, WooCommerce AI chat |
+| **UK online retailer**<br>Medusa, Next.js and Sanity, sole developer | Storefront and backend, Shopify product import, Mollie payments and saved cards, age checks, order holds, Algolia search, and ShipStation and Omnisend integrations |
 | **Garment manufacturing ERP**<br>NestJS and Next.js, built with a small team | Built production schedules, analytics, and Excel and PDF reports. Also worked on quotes, samples and order tracking |
 | **[VidyaOS](https://vidyaos.school)**<br>School management, from my own company, Eryx Innovations Lab | Students, attendance, fees and receipts for multiple schools, with RFID attendance |
 
@@ -44,7 +58,7 @@ I work full-time at Empire Imports, and part-time as a Senior Software Engineer 
 
 ## Engineering decisions
 
-Most of my work is in private repositories, so here is how I solved some of the harder problems. I'm happy to walk through any of them in an interview.
+Most of my work is in private repositories, so here is how I solved some of the harder problems. Ask me about any of them on a call.
 
 | Problem | What I did |
 |---|---|
@@ -66,8 +80,8 @@ Most of my work is in private repositories, so here is how I solved some of the 
 
 ## Skills
 
-- **Commerce:** MedusaJS v2, WooCommerce, B2B and wholesale, checkout, promotions, inventory
-- **Payments:** Stripe, Authorize.net, PayPal, Braintree
+- **Commerce:** MedusaJS v2, WooCommerce, B2B and wholesale, checkout, promotions, inventory, Algolia search
+- **Payments:** Stripe, Authorize.net, Mollie, PayPal, Braintree
 - **Backend:** TypeScript, Node.js, NestJS, PostgreSQL, Redis, REST APIs, webhooks
 - **ERP and accounting:** SAP Business One, OrderTime, Acumatica, Xero
 - **CMS:** Payload CMS, Sanity
