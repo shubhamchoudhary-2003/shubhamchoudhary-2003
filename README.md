@@ -4,7 +4,7 @@
 
 I build commerce platforms end to end: checkout, payments, ERP and warehouse integrations, storefronts and admin tools.
 
-Senior Software Engineer at [306 Technologies](https://306technologies.com/about), a [listed Medusa expert](https://medusajs.com/experts/306-technologies), and a contributor to Medusa core.
+I work full-time at Empire Imports, and part-time as a Senior Software Engineer at [306 Technologies](https://306technologies.com/about), a [listed Medusa expert](https://medusajs.com/experts/306-technologies). I also contribute to Medusa core.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/shubham-choudhary-5074251ba/)
 
@@ -12,10 +12,10 @@ Senior Software Engineer at [306 Technologies](https://306technologies.com/about
 
 | Project | What I built or worked on |
 |---|---|
-| **[Wipertech](https://306technologies.com/projects/wipertech)**<br>Wiper retailer, Australia and New Zealand | Warehouse, courier, accounting and ERP integrations, vehicle data, refunds and order management |
+| **[Wipertech](https://www.wipertech.com.au)**<br>Wiper retailer, Australia and New Zealand ([case study](https://306technologies.com/projects/wipertech)) | Warehouse, courier, accounting and ERP integrations, vehicle data, refunds and order management |
 | **Waylo Commerce**<br>B2B platform on Medusa | Company accounts, credit and spending limits, sales rep ordering, card and ACH payments, point of sale payments |
 | **Waylo Cloud**<br>Hosting for Waylo stores | Deployments and rollback, billing, single sign-on, roles and permissions |
-| **Empire stores**<br>Including Vapor Empire and Loyal Distribution | Retail and wholesale storefronts, checkout, audit logs, order fees and holds, analytics, WooCommerce AI chat |
+| **Empire Imports**<br>Shared platform for several live stores: [Vapor Empire](https://vaporempire.com), [Flawless Vape Shop](https://flawlessvapeshop.com), [Puffin Vape Shop](https://puffinvapeshop.com), [Vapor Bridge](https://vaporbridge.com), [The Vaping Empire](https://thevapingempire.com) and [Loyal Distribution](https://loyaldistribution.com) | Retail and wholesale storefronts, checkout, audit logs, order fees and holds, analytics, WooCommerce AI chat |
 
 ## Open source
 
