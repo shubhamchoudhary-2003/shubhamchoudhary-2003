@@ -1,0 +1,7 @@
+title: Shubham Choudhary, Senior Software Engineer
+description: Senior Software Engineer working on commerce, ERP, CMS and payments with MedusaJS, Next.js, NestJS and TypeScript. Medusa core contributor.
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-readme-index
